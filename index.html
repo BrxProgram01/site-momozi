@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para a Pessoa Que Eu Mais Amo</title>
+    <style>
+        /* O CSS está incorporado aqui, conforme solicitado */
+        body {
+            /* Imagem de fundo de Sakura (image_be4283.jpg) */
+            background-image: url('sakura-anime-wallpaper-l90bx45ls0lyez6e.jpg'); /* RENOMEIE A SUA IMAGEM DA SAKURA PARA 'sakura-wallpaper.jpg' */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #fff; /* Texto branco */
+            text-align: center;
+            min-height: 100vh;
+            overflow: hidden; /* Importante para o efeito de pétalas */
+            position: relative;
+        }
+
+        .content {
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.4); /* Fundo semi-transparente para o texto */
+            margin: 50px auto 20px auto;
+            border-radius: 10px;
+            max-width: 800px;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #ff99cc; /* Cor de cerejeira para o título */
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        .rotating-image {
+            width: 250px; /* Tamanho da imagem da moça */
+            height: 250px;
+            border-radius: 50%; /* Deixa a imagem redonda */
+            object-fit: cover;
+            border: 5px solid #ff99cc; /* Borda rosa */
+            margin: 30px auto;
+            animation: girar 10s linear infinite; /* Aplica a animação de rotação */
+            display: block;
+        }
+
+        /* Animação para a imagem girar */
+        @keyframes girar {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* --- Estilo e Animação das Pétalas --- */
+
+        .petal {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: rgba(255, 192, 203, 0.8); /* Rosa claro */
+            border-radius: 50%;
+            pointer-events: none; /* Ignora cliques */
+            animation: fall linear infinite;
+            z-index: 5;
+        }
+
+        /* Animação de queda e balanço das pétalas */
+        @keyframes fall {
+            0% {
+                transform: translate(0, -10vh) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translate(0, 100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* Ajustes de animação para variações */
+        .petal:nth-child(2n) {
+            animation-duration: 8s;
+            animation-delay: 2s;
+            left: 20%;
+        }
+
+        .petal:nth-child(3n) {
+            animation-duration: 12s;
+            animation-delay: 4s;
+            left: 50%;
+        }
+
+        .petal:nth-child(5n) {
+            animation-duration: 6s;
+            animation-delay: 1s;
+            left: 70%;
+        }
+        
+        /* Crie várias pétalas para o efeito visual */
+        /* Configurações básicas de 15 pétalas - Você pode adicionar mais se quiser! */
+        .petal:nth-child(1) { left: 5%; animation-duration: 9s; animation-delay: 0s; }
+        .petal:nth-child(2) { left: 15%; animation-duration: 11s; animation-delay: 1s; }
+        .petal:nth-child(3) { left: 25%; animation-duration: 7s; animation-delay: 2s; }
+        .petal:nth-child(4) { left: 35%; animation-duration: 13s; animation-delay: 0.5s; }
+        .petal:nth-child(5) { left: 45%; animation-duration: 8s; animation-delay: 3s; }
+        .petal:nth-child(6) { left: 55%; animation-duration: 10s; animation-delay: 1.5s; }
+        .petal:nth-child(7) { left: 65%; animation-duration: 6s; animation-delay: 4s; }
+        .petal:nth-child(8) { left: 75%; animation-duration: 14s; animation-delay: 2.5s; }
+        .petal:nth-child(9) { left: 85%; animation-duration: 9s; animation-delay: 4.5s; }
+        .petal:nth-child(10) { left: 95%; animation-duration: 11s; animation-delay: 5s; }
+        .petal:nth-child(11) { left: 10%; animation-duration: 7s; animation-delay: 6s; }
+        .petal:nth-child(12) { left: 30%; animation-duration: 12s; animation-delay: 7s; }
+        .petal:nth-child(13) { left: 50%; animation-duration: 8s; animation-delay: 8s; }
+        .petal:nth-child(14) { left: 70%; animation-duration: 10s; animation-delay: 9s; }
+        .petal:nth-child(15) { left: 90%; animation-duration: 6s; animation-delay: 10s; }
+
+    </style>
+</head>
+<body>
+
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+
+    <div class="content">
+        <h1>Para Você! ❤️</h1>
+
+        <p>
+            Esse é um site básico feito para a pessoa que eu mais amo no mundo!!!<br>
+            Ainda sou iniciante nisso, porém quero muito aprender sobre, e achei que fazer um site de início pra você,<br>
+            acompanhando minha evolução e dedicando meu tempo pra você, seria a melhor forma de demonstrar o quanto eu te amo!
+        </p>
+    </div>
+
+    <img src="Livialinda.jpg.jpeg" alt="Livialinda.jpg.jpeg" class="rotating-image"> </body>
+</html>
